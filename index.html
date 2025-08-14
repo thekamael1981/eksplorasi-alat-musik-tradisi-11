@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eksplorasi Alat Musik Tradisi - Seni Musik Kelas XI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <h1 class="main-title">Eksplorasi Alat Musik Tradisi</h1>
+            <div class="teacher-info">
+                <div class="teacher-name">Subiono Ahmad</div>
+                <div class="teacher-role">Pengampu Mapel Seni Musik</div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <nav class="section-nav">
+            <button class="nav-btn active" data-section="tujuan">Tujuan Pembelajaran</button>
+            <button class="nav-btn" data-section="apersepsi">Apersepsi</button>
+            <button class="nav-btn" data-section="aktivitas">Aktivitas</button>
+            <button class="nav-btn" data-section="asesmen">Asesmen</button>
+        </nav>
+
+        <div class="content-sections">
+            <!-- Tujuan Pembelajaran Section -->
+            <section id="tujuan" class="content-section active">
+                <h2>Tujuan Pembelajaran</h2>
+                <div class="learning-objective">
+                    <p>Menjelaskan ragam instrumen musik tradisi Indonesia berdasarkan klasifikasi dan asal daerahnya.</p>
+                    <ul>
+                        <li>Mengidentifikasi jenis-jenis alat musik tradisional Indonesia</li>
+                        <li>Mengelompokkan alat musik berdasarkan cara memainkannya (idiophone, membranophone, chordophone, aerophone)</li>
+                        <li>Memahami hubungan alat musik tradisional dengan budaya lokal</li>
+                        <li>Mengapresiasi keragaman musik tradisional Nusantara</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Apersepsi Section -->
+            <section id="apersepsi" class="content-section">
+                <h2>Apersepsi</h2>
+                <div class="apersepsi-content">
+                    <p>Indonesia memiliki kekayaan budaya yang luar biasa, salah satunya adalah instrumen musik tradisional. Setiap daerah di Indonesia memiliki alat musik khas yang mencerminkan identitas dan nilai-nilai budaya setempat. Dari gamelan Jawa yang megah, angklung Sunda yang merdu, hingga tifa Papua yang berirama kuat, semuanya menceritakan kisah peradaban bangsa kita.</p>
+                    
+                    <p>Alat musik tradisional bukan hanya sekedar benda untuk menghasilkan bunyi, tetapi juga merupakan warisan leluhur yang sarat makna filosofis dan spiritual. Melalui eksplorasi ini, kita akan memahami bagaimana musik tradisional menjadi jembatan yang menghubungkan masa lalu dengan masa kini, serta perannya dalam melestarikan identitas budaya bangsa.</p>
+
+                    <div class="reflection-prompt">
+                        <h3>Renungkan:</h3>
+                        <p>Alat musik tradisional apa yang paling familiar dengan Anda? Apa yang membuat alat musik tersebut istimewa bagi daerah asalnya?</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Aktivitas Section -->
+            <section id="aktivitas" class="content-section">
+                <h2>Aktivitas</h2>
+                
+                <!-- Video Section -->
+                <div class="activity-block">
+                    <h3>📹 Putar Video</h3>
+                    <p>Tonton video berikut untuk memahami keragaman alat musik tradisional Indonesia:</p>
+                    <div class="video-container">
+                        <iframe 
+                            src="https://www.youtube.com/embed/jwBn6YAFcgg?start=60" 
+                            title="Alat Musik Tradisional Indonesia" 
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+
+                <!-- Pertanyaan Pemantik -->
+                <div class="activity-block">
+                    <h3>💭 Pertanyaan Pemantik</h3>
+                    <div id="discussion-questions" class="discussion-questions">
+                        <!-- Questions will be loaded from data.js -->
+                    </div>
+                </div>
+
+                <!-- Diskusi Klasikal -->
+                <div class="activity-block">
+                    <h3>🎵 Diskusi Klasikal: Klasifikasi Alat Musik Tradisional</h3>
+                    <div id="instrument-classification" class="instrument-classification">
+                        <!-- Content will be loaded from data.js -->
+                    </div>
+                </div>
+
+                <!-- Quiz Section -->
+                <div class="activity-block">
+                    <h3>🧩 Kuis Interaktif</h3>
+                    <div id="quiz-container" class="quiz-container">
+                        <div id="quiz-questions">
+                            <!-- Quiz questions will be loaded here -->
+                        </div>
+                        <div class="quiz-controls">
+                            <button id="reset-quiz" class="btn-secondary">Ulangi Kuis</button>
+                            <div id="quiz-score" class="quiz-score"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Asesmen Section -->
+            <section id="asesmen" class="content-section">
+                <h2>Asesmen</h2>
+                
+                <!-- Refleksi -->
+                <div class="assessment-block">
+                    <h3>📝 Refleksi</h3>
+                    <p>Tuliskan refleksi Anda tentang pembelajaran alat musik tradisional hari ini:</p>
+                    <textarea 
+                        id="reflection-text" 
+                        placeholder="Apa yang telah Anda pelajari tentang alat musik tradisional Indonesia? Bagaimana pembelajaran ini mengubah pemahaman Anda tentang kekayaan budaya bangsa?"
+                        rows="6">
+                    </textarea>
+                    <button id="save-reflection" class="btn-primary">Simpan Refleksi</button>
+                    <div id="reflection-status" class="status-message"></div>
+                </div>
+
+                <!-- Tugas Kelompok -->
+                <div class="assessment-block">
+                    <h3>👥 Tugas Kelompok</h3>
+                    <div class="group-assignment">
+                        <h4>Proyek: Penelitian Alat Musik Tradisional Daerah</h4>
+                        <p><strong>Tujuan:</strong> Mengidentifikasi dan mempresentasikan satu alat musik tradisional dari daerah tertentu.</p>
+                        
+                        <h4>Langkah-langkah:</h4>
+                        <ol>
+                            <li>Bentuk kelompok 4-5 orang</li>
+                            <li>Pilih satu alat musik tradisional dari daerah di Indonesia</li>
+                            <li>Lakukan penelitian tentang:
+                                <ul>
+                                    <li>Asal daerah dan sejarah alat musik</li>
+                                    <li>Cara pembuatan dan bahan yang digunakan</li>
+                                    <li>Teknik memainkan alat musik</li>
+                                    <li>Fungsi dalam kehidupan masyarakat setempat</li>
+                                    <li>Makna filosofis atau spiritual</li>
+                                </ul>
+                            </li>
+                            <li>Buat presentasi dengan durasi 10-15 menit</li>
+                            <li>Sertakan audio/video demonstrasi jika memungkinkan</li>
+                        </ol>
+
+                        <h4>Kriteria Penilaian:</h4>
+                        <ul>
+                            <li>Kelengkapan informasi (25%)</li>
+                            <li>Keakuratan data (25%)</li>
+                            <li>Kreativitas presentasi (25%)</li>
+                            <li>Kerjasama tim (25%)</li>
+                        </ul>
+
+                        <p><strong>Waktu Pengumpulan:</strong> 2 minggu setelah pembelajaran ini</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>Dibuat untuk pembelajaran Seni Musik Kelas XI</p>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
